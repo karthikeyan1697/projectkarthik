@@ -51,6 +51,7 @@ public class Table {
 		System.out.println("-----cell type----");
 		CellType cellType = c.getCellType();
 		System.out.println(cellType);	
+		 System.out.println("Sathish");
 		
 		
 		// 0 ----number/date  //1------String / char
